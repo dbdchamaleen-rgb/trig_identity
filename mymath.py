@@ -9,7 +9,7 @@ def sinc2d(x, y):
     elif y == 0:
         return m.sin(x)/x
     else:
-        return (m.sin(x)/x)*(m.sin(y)/y)
+        return (m.cos(x-y)-m.cos(x+y))/2*x*y
 
 
 def addone(x):
